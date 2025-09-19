@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hack copy-paste</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        @font-face {
+            font-family: Helvetica Now Display ;
+            src: url("./HelveticaNowDisplayMedium.ttf");
+        }
+    </style>
+</head>
+<body>
+    <div class=" bg-blue-300 font-[Helvetica_Now_Display]">
+        <div class="flex flex-col w-full h-[80vh] justify-center items-center ">
+            <h1 class="hack text-3xl font-medium " >Pls don't Copy it🙃.</h1>
+        </div>
+        <div class="w-full h-[20vh] text-xl flex flex-col  items-center  ">
+           <h1 class="">Notice:</h1>
+           <ol>
+            <li >1. This is only for Fun purpose.</li>
+            <li >2. Please don't take this joke seriously</li>
+           </ol>
+        </div>
+    </div>
+
+    <script>
+        let hack = document.querySelector(".hack")
+        hack.addEventListener('copy', function(event){
+            event.clipboardData.setData("text/plain","🖕");
+            event.preventDefault();
+        })
+    </script>
+
+</body>
+</html>
